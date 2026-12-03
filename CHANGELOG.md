@@ -1,5 +1,11 @@
 # Changelog
 
+## [3.5.1](https://github.com/mll-lab/rector-config/compare/v3.5.0...v3.5.1) (2026-12-03)
+
+### Bug Fixes
+
+* use the FuncCallToNewRector of rector-laravel, removed from Rector 2.9 ([#13](https://github.com/mll-lab/rector-config/issues/13)) ([a8da39b](https://github.com/mll-lab/rector-config/commit/a8da39b862faf861093d0888f6776159ddd626a2))
+
 ## [3.5.0](https://github.com/mll-lab/rector-config/compare/v3.4.0...v3.5.0) (2026-11-13)
 
 ### Features
