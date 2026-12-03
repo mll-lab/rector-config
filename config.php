@@ -34,4 +34,5 @@ function laravel(RectorConfig $rectorConfig): void
     $rectorConfig->ruleWithConfiguration(\RectorLaravel\Rector\FuncCall\FuncCallToNewRector::class, [
         'collect' => \Illuminate\Support\Collection::class,
     ]);
+    // TODO rewrite Collection::make() with StaticCallToNewRector after https://github.com/driftingly/rector-laravel/pull/627 is released
 }
