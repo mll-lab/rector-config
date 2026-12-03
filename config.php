@@ -31,13 +31,7 @@ function laravel(RectorConfig $rectorConfig): void
 {
     config($rectorConfig);
     $rectorConfig->rule(\MLL\RectorConfig\Rector\PrimaryKeyColumnToIDAliasRector::class);
-    $rectorConfig->ruleWithConfiguration(\Rector\Transform\Rector\FuncCall\FuncCallToNewRector::class, [
+    $rectorConfig->ruleWithConfiguration(\RectorLaravel\Rector\FuncCall\FuncCallToNewRector::class, [
         'collect' => \Illuminate\Support\Collection::class,
-    ]);
-    $rectorConfig->ruleWithConfiguration(\Rector\Transform\Rector\StaticCall\StaticCallToNewRector::class, [
-        new \Rector\Transform\ValueObject\StaticCallToNew(
-            class: \Illuminate\Support\Collection::class,
-            method: 'make',
-        ),
     ]);
 }

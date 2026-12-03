@@ -15,7 +15,8 @@
   ],
   "require": {
     "php": "^8.3",
-    "rector/rector": "^1.2.7 || ^2.0.10"
+    "driftingly/rector-laravel": "^2.7.2",
+    "rector/rector": "^2.7"
   },
   "require-dev": {
     "ergebnis/composer-normalize": "^2.13",
